@@ -2,11 +2,17 @@
 
 # Hey, I'm Simo 👋
 
-### Front-End Developer in Progress | Future Full-Stack Developer
+### Aspiring Front-End Developer | Future Full-Stack Developer
 
-Building modern, responsive web experiences — one project at a time.
+I build interactive web experiences, explore new technologies, and turn ideas into real projects.
 
 <br>
+
+<a href="https://simo.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-3395ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
+</a>
+
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=simo-g1&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
@@ -16,14 +22,15 @@ Building modern, responsive web experiences — one project at a time.
 
 ## 🧑‍💻 About Me
 
-I'm Mohamed Ahmed, also known as Simo.
+I'm **Mohamed Ahmed**, also known as **Simo** — a student passionate about web development, creative problem-solving, and continuous learning.
 
-A web development student passionate about building websites, solving problems, and continuously improving my skills.
-
-- 🌱 Currently learning **JavaScript** and strengthening my Front-End skills.
-- 💻 Enjoy building responsive and user-friendly websites.
+- 🌱 Currently strengthening my **JavaScript** and Front-End development skills.
+- 💻 Building projects using **Vanilla HTML, CSS, and JavaScript**.
+- 🧩 Exploring DOM, Browser APIs, and modular JavaScript architecture.
 - 🎯 Working toward becoming a **Full-Stack Developer**.
-- 🧠 I believe in learning by building real projects.
+- 📚 Learning by building real-world projects and experimenting with new ideas.
+
+I believe the best way to learn programming is to build, experiment, make mistakes, and keep improving.
 
 ---
 
@@ -35,7 +42,7 @@ A web development student passionate about building websites, solving problems, 
   <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript" />
 </p>
 
-### Tools I Use
+### Tools & Development Environment
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code" />
@@ -45,9 +52,23 @@ A web development student passionate about building websites, solving problems, 
 
 ## 🚀 Featured Projects
 
-*Some of the projects I've built during my learning journey.*
+Here are some projects from my development journey:
 
-<!-- Add your best projects here -->
+### 🌐 SIMO Portfolio
+My personal developer portfolio, built from scratch using Vanilla HTML, CSS, and JavaScript.
+
+- Responsive design with Arabic and English support.
+- Interactive animations and custom visual effects.
+- Dark and Light themes.
+- Projects, certificates, and development journey showcase.
+
+**[Live Website](https://simo.vercel.app)**
+
+### 💪 VALHAN MUSCLES
+A fitness-focused web platform designed to provide training resources, educational content, and interactive tools.
+
+### 🛍️ HyperNest
+An e-commerce-inspired web project focused on building an engaging shopping experience.
 
 ---
 
@@ -59,7 +80,7 @@ A web development student passionate about building websites, solving problems, 
 
 <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=simo-g1&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
 
-<br>
+<br><br>
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=simo-g1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
@@ -79,15 +100,17 @@ A web development student passionate about building websites, solving problems, 
   <a href="https://www.facebook.com/simo.g3.dev">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-  <a href="https://wa.me/201010356493">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-</a>
+  <a href="https://www.linkedin.com/in/mohamed-simo-086654399">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
 
 <div align="center">
 
-*Learning, building, and getting better every day.*
+### Always Learning. Always Building. 🚀
+
+*One step at a time, one project at a time.*
 
 </div>
