@@ -8,7 +8,7 @@ I build interactive web experiences, explore new technologies, and turn ideas in
 
 <br>
 
-<a href="[https://simo.vercel.app](https://simo-g1.vercel.app/)">
+<a href="https://simo-g1.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-3395ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
 </a>
 
